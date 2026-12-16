@@ -1,0 +1,33 @@
+---
+position: 15
+category: personal
+thumbnail: ./thumbnail.png
+title: Paper Bomb War
+description: Real-time 2-player web version of the classic fold-the-paper bomb game.
+demo: https://bomb.aglabs.id
+---
+
+The classic fold-the-paper "soldier bomb" game, now on the web — hide your soldiers, mark a spot on your half, and the bomb lands on the mirrored point of your opponent's side. No randomness, just judging the fold by eye.
+
+---
+
+## Features
+
+- 🎯 **Mirror Shots** - Mark your half, the paper folds, the bomb lands on the enemy side
+- 💥 **Headshots & Nukes** - Soldiers have 2 lives, headshots kill instantly, one nuke per game
+- 📱 **Local Play** - Free 2-player on one device or vs. the computer, no login needed
+- 🌐 **Online Play** - Real-time rooms over WebSocket with access-code login
+- 🛡️ **Server-Authoritative** - Clients send intents only, the server decides every hit
+- 🔄 **Seamless Deploys** - Running games are saved and resume after an update
+
+---
+
+## Tech Stack
+
+- [React](https://react.dev) - UI & Canvas Rendering
+- [TypeScript](https://www.typescriptlang.org) - Type Safety
+- [Vite](https://vite.dev) - Build Tool
+- [Go](https://go.dev) - HTTP & WebSocket Server, Game Engine
+- [SQLite](https://sqlite.org) - Access Codes & Sessions
+- [Docker](https://www.docker.com) - Packaging & Deployment
+- [Cloudflare](https://www.cloudflare.com) - Pages, Tunnel & R2 Backups
