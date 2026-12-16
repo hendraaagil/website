@@ -7,13 +7,13 @@
 		"username": "hendraaagil",
 		"email": "hi@hndr.xyz",
 		"cv": "https://drive.google.com/file/d/12RkZgFIDxxUycx5nDAFY73npcAX4WZIu/view?usp=sharing",
-		"headline": "Software Crafter // Frontend Engineer",
-		"summary": "A frontend-focused software engineer with a full-stack mindset and a passion for crafting digital experiences that truly solve problems.",
-		"bio": "A frontend-focused software engineer with a full-stack mindset and a passion for crafting digital experiences that truly solve problems. Over the past 5+ years, I've taken on founding engineer, product ownership, and team leadership roles across startups, companies, and communities, helping build platforms used by thousands of users. I enjoy building intuitive UIs, integrating AI-powered features, and exploring what's next in the web ecosystem.",
+		"headline": "Software Engineer",
+		"summary": "A full-stack software engineer who builds reliable, end-to-end products, from intuitive interfaces to the APIs and infrastructure behind them.",
+		"bio": "A full-stack software engineer who builds reliable, end-to-end products, from intuitive interfaces to the APIs and infrastructure behind them. Over the past 5+ years, I've taken on founding engineer, product ownership, and team leadership roles across startups, companies, and communities, helping build platforms used by thousands of users. I enjoy designing systems that scale, shipping polished user experiences, integrating AI-powered features, and exploring what's next in software engineering.",
 		"description": [
 			"👋 Hello! My name is <strong>Hendra Agil Syaputra</strong>, usually called <strong>Hendra</strong> / <strong>Agil</strong>. Born and raised in Karanganyar Regency, Central Java, Indonesia. Graduated from SMKN 2 Karanganyar in 2021 as a Software Engineering student, and currently studying at Binus Online Learning.",
-			"I'm a frontend-focused software engineer with a full-stack mindset — passionate about crafting digital experiences that actually solve problems. My journey started back in 2019 when I first picked up PHP in school, and since then I've gone deeper into JavaScript, Node.js, and React. Over the past 5+ years, I've taken on founding engineer, product ownership, and team leadership roles across companies and communities, building platforms used by thousands of users.",
-			"Outside of building things, I'm always exploring what's next in the web ecosystem, whether it's accessibility, testing, CI/CD, or AI-powered features. I enjoy the process of turning ideas into intuitive, reliable products just as much as connecting with people who share the same curiosity."
+			"I'm a full-stack software engineer who enjoys owning products end to end — from database design and APIs to the interfaces people actually use. My journey started back in 2019 when I first picked up PHP in school, and since then I've worked across JavaScript, TypeScript, Node.js, Go, and React, along with databases, containers, and cloud platforms. Over the past 5+ years, I've taken on founding engineer, product ownership, and team leadership roles across companies and communities, building platforms used by thousands of users.",
+			"Outside of building things, I'm always exploring what's next in software engineering, whether it's system design, testing, CI/CD, developer tooling, or AI-powered features. I enjoy the process of turning ideas into reliable, well-crafted products just as much as connecting with people who share the same curiosity."
 		],
 		"skills": [
 			{
